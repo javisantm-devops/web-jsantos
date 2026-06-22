@@ -1,0 +1,4 @@
+Coloca aquí tu CV en PDF con el nombre "cv.pdf" (ruta final: /cv.pdf).
+El botón "Descargar CV" del hero lo enlaza automáticamente.
+
+Si prefieres otro nombre o desactivar el botón, edita src/data/config.ts -> config.cv
